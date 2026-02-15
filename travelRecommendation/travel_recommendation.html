@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TravelBloom</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #0f2f2f;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        nav h2 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .search-bar input {
+            padding: 6px;
+        }
+
+        .search-bar button {
+            padding: 6px 10px;
+            margin-left: 5px;
+            cursor: pointer;
+        }
+
+        /* HOME SECTION */
+        .home {
+            background-image: url("https://images.unsplash.com/photo-1505761671935-60b3a7427bad");
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+        }
+
+        .home-content {
+            max-width: 600px;
+        }
+
+        .home-content h1 {
+            font-size: 48px;
+        }
+
+        .home-content button {
+            padding: 10px 20px;
+            margin-top: 15px;
+            background-color: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* RESULTS */
+        #results {
+            padding: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        /* ABOUT */
+        .about, .contact {
+            padding: 40px;
+            background: white;
+        }
+
+        .team {
+            display: flex;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        /* CONTACT */
+        .contact form {
+            max-width: 400px;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>TravelBloom</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Enter destination or keyword">
+            <button id="searchBtn">Search</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Explore Dream Destination</h1>
+            <p>
+                Discover breathtaking places, explore cultures,
+                and plan your next unforgettable journey.
+            </p>
+            <button>Book Now</button>
+        </div>
+    </section>
+
+    <!-- RESULTS SECTION -->
+    <section id="results"></section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            TravelBloom helps travelers discover the best destinations
+            around the world. We focus on beaches, temples, and
+            country-based experiences.
+        </p>
+
+        <h3>Our Team</h3>
+        <div class="team">
+            <div>
+                <h4>John Doe</h4>
+                <p>CEO</p>
+            </div>
+            <div>
+                <h4>Celina Thomas</h4>
+                <p>Team Lead</p>
+            </div>
+            <div>
+                <h4>Mike Tyson</h4>
+                <p>Delivery Head</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+</html>
+
+
